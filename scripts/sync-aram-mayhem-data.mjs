@@ -250,19 +250,85 @@ export function parseItemSection(rsc, prefix, patch = extractPatch(rsc)) {
   return rows;
 }
 
-/**
- * Skill leveling. The 18-cell sequence is the robust signal; max-priority order
- * (excluding R) is derived from first appearance in that sequence. Returns null
- * when no skill cells are present (e.g. Viktor).
- */
+/** Read the ranked icons and the indexed skill slots independently. */
 export function parseSkills(rsc) {
-  const sequence = [...rsc.matchAll(/"children":"([QWER])"/g)].map((x) => x[1]).slice(0, 18);
-  if (sequence.length === 0) return null;
-  const order = [];
-  for (const letter of sequence) {
-    if (letter !== "R" && !order.includes(letter)) order.push(letter);
+  const caption = "SkillOrder Table";
+  if (!rsc.includes(caption)) return null;
+
+  // Flight emits JSON records and can reference cells before their records
+  // arrive. Resolve in structural order, not in stream order. Never execute it.
+  const records = new Map();
+  for (const line of rsc.split("\n")) {
+    const record = /^([0-9a-f]+):(\[.*)$/.exec(line);
+    if (!record) continue;
+    try {
+      records.set(record[1], JSON.parse(record[2]));
+    } catch {
+      // Ignore non-JSON Flight records.
+    }
   }
-  return { order, sequence };
+  const element = (node) => Array.isArray(node) && node[0] === "$" && node[3];
+  const resolve = (node) => {
+    const ref = typeof node === "string" && /^\$L([0-9a-f]+)$/.exec(node);
+    return ref ? records.get(ref[1]) : node;
+  };
+  const tables = [...records.values()].filter((node) => {
+    const children = element(node)?.children;
+    return Array.isArray(children) && children.some((child) => {
+      const tag = resolve(child);
+      return tag?.[1] === "caption" && element(tag)?.children === caption;
+    });
+  });
+  if (tables.length === 0) return null;
+
+  function visit(node, onElement, ancestors = new Set()) {
+    node = resolve(node);
+    if (!Array.isArray(node) || ancestors.has(node)) return;
+    ancestors.add(node);
+    const props = element(node);
+    if (props) {
+      onElement(node, props);
+      visit(props.children, onElement, ancestors);
+    } else {
+      for (const child of node) visit(child, onElement, ancestors);
+    }
+    ancestors.delete(node);
+  }
+  function letter(node) {
+    const letters = [];
+    visit(node, (tag, props) => {
+      if (tag[1] === "strong" && typeof props.children === "string" && /^[QWER]$/.test(props.children)) {
+        letters.push(props.children);
+      }
+    });
+    return letters.length === 1 ? letters[0] : null;
+  }
+
+  const sequences = new Set();
+  const priorities = new Set();
+  for (const table of tables) {
+    visit(table, (_, { children }) => {
+      if (!Array.isArray(children) || element(children)) return;
+      const siblings = children.map(resolve);
+      const slots = siblings.filter((tag) => element(tag) && tag[1] === "span" && /^\d+$/.test(tag[2] ?? ""));
+      if (slots.length && slots.length === siblings.length && slots.every((tag, i) => tag[2] === String(i))) {
+        const sequence = slots.map(letter);
+        if (sequence.every(Boolean)) sequences.add(sequence.join(""));
+      }
+      const icons = siblings.filter((tag) => element(tag) && /^skill_\d+$/.test(tag[2] ?? ""));
+      if (icons.length && icons.every((tag, i) => tag[2] === `skill_${i}`)) {
+        const order = icons.map(letter);
+        if (order.every((key) => key && key !== "R") && new Set(order).size === order.length) {
+          priorities.add(order.join(""));
+        }
+      }
+    });
+  }
+  if (sequences.size !== 1) return null;
+  return {
+    order: priorities.size === 1 ? [...priorities.values().next().value] : [],
+    sequence: [...sequences.values().next().value],
+  };
 }
 
 /** Parse one champion detail page into the v3 champion detail shape. */

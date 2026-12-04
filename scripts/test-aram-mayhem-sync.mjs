@@ -43,6 +43,33 @@ function sampleChampions(count) {
   }));
 }
 
+// Reduced from the Dec 4 zh-cn /build payloads. Flight can inline or
+// stream a row/cell separately; references define its visual position.
+function skillTableRsc(priorities, letters, { streamed = false, skipSlot = -1 } = {}) {
+  const el = (tag, key, children) => ["$", tag, key, { children }];
+  const priority = (letters) => el("div", null, [...letters].map((letter, i) =>
+    el("$1", `skill_${i}`, [false, el("div", null, el("strong", null, letter))])));
+  const definitions = [];
+  const slots = [...letters].map((letter, i) => {
+    if (i === skipSlot) return false;
+    const cell = el("span", String(i), ["$undefined", el("strong", null, letter)]);
+    if (!streamed || i < 4) return cell;
+    const id = (64 + i).toString(16);
+    definitions.unshift(`${id}:${JSON.stringify(cell)}`);
+    return `$L${id}`;
+  });
+  const row = el("div", null, slots);
+  if (streamed) definitions.push(`20:${JSON.stringify(row)}`);
+  const table = el("$L9", null, [
+    el("caption", null, "SkillOrder Table"),
+    el("tbody", null, el("tr", null, el("td", null, [
+      ...priorities.map(priority), streamed ? "$L20" : row,
+    ]))),
+  ]);
+  return [`1:${JSON.stringify(el("strong", null, "R"))}`,
+    `2:${JSON.stringify(table)}`, ...definitions].join("\n") + "\n";
+}
+
 // A minimal but real-shaped detail RSC fragment with augments, items, skills.
 function makeDetailRsc() {
   const aug = (idx, id, name, icon) =>
@@ -53,8 +80,7 @@ function makeDetailRsc() {
   const starter = `"starter_items_0",{"children":[${item(1038, "暴风之剑")}]}`;
   const boots = `"boots_0",{"children":[${item(3006, "狂战士胫甲")}]}`;
   const core = `"core_items_0",{"children":[${item(3031, "无尽之刃")},${item(3085, "卢安娜的飓风")}]}`;
-  const skills = `"skill_0",{}` + `,"children":"Q","children":"W","children":"E","children":"Q"`;
-  return `${augs},["$","tr",${starter}],["$","tr",${boots}],["$","tr",${core}],["$","li",${skills}`;
+  return `${augs},["$","tr",${starter}],["$","tr",${boots}],["$","tr",${core}]\n${skillTableRsc(["QWE"], "QWEQ")}`;
 }
 
 console.log("ARAM Mayhem sync tests (schema v4)");
@@ -92,10 +118,23 @@ check("parseItemSection groups item rows by section", () => {
   assert.match(core[0].items[0].dataDragonIconUrl, /\/img\/item\/3031\.png$/, "item should expose Data Dragon icon URL");
 });
 
-check("parseSkills returns order + sequence, or null when absent", () => {
-  const skills = parseSkills(makeDetailRsc());
-  assert.ok(skills && Array.isArray(skills.order) && skills.order.length > 0);
-  assert.equal(parseSkills("<no skill cells here>"), null, "missing skills => null");
+check("Viktor: duplicate priority icons do not become level slots", () => {
+  const sequence = "QWEEEREQEQRQQWW";
+  assert.deepEqual(parseSkills(skillTableRsc(["EQW", "EQW"], sequence, { streamed: true })),
+    { order: [..."EQW"], sequence: [...sequence] });
+});
+
+check("Twisted Fate: one priority block does not become level slots", () => {
+  const sequence = "QWEQQRQWQWRWWEE";
+  assert.deepEqual(parseSkills(skillTableRsc(["QWE"], sequence)),
+    { order: [..."QWE"], sequence: [...sequence] });
+});
+
+check("parseSkills does not fabricate a sequence from priority or unrelated icons", () => {
+  assert.equal(parseSkills(skillTableRsc(["EQW"], "")), null);
+  assert.equal(parseSkills(skillTableRsc(["EQW"], "QWEE", { skipSlot: 1 })), null);
+  assert.equal(parseSkills('1:["$","strong",null,{"children":"R"}]'), null);
+  assert.deepEqual(parseSkills(skillTableRsc([], "QWE")), { order: [], sequence: [..."QWE"] });
 });
 
 // --- buildSnapshot protections ---
