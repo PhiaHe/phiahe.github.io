@@ -4,8 +4,8 @@
   "source": "opgg",
   "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem",
   "patch": "16.24.1",
-  "syncedAt": "2026-12-12T18:49:06.650Z",
-  "sourceHash": "248868ffad78b76a7dd136ff67dabc00249c83f75d5910a12969a81c045cc038",
+  "syncedAt": "2026-12-12T22:35:53.312Z",
+  "sourceHash": "578676777245738953d1d1aec79c1976fc39139294e3ec6afe35163ea475c4d2",
   "championCount": 173,
   "detailCount": 173,
   "failedDetailCount": 0,
@@ -34,7 +34,7 @@
       "tierLabel": "S",
       "rank": 1,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/twistedfate/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -508,7 +508,7 @@
       "tierLabel": "S",
       "rank": 2,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/morgana/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -1015,7 +1015,7 @@
       "tierLabel": "S",
       "rank": 3,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/teemo/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -1478,7 +1478,7 @@
       "tierLabel": "S",
       "rank": 4,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/tahmkench/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -1546,22 +1546,6 @@
           "priority": 4
         },
         {
-          "id": "1029",
-          "metaId": "1029",
-          "iconFile": "EtherealWeapon_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/EtherealWeapon_large.png",
-            "source": "opgg",
-            "id": "1029",
-            "file": "EtherealWeapon_large.png"
-          },
-          "name": {
-            "zh": "虚幻武器",
-            "en": "虚幻武器"
-          },
-          "priority": 5
-        },
-        {
           "id": "1152",
           "metaId": "1152",
           "iconFile": "Quest_SteelYourHeart_large.png",
@@ -1574,6 +1558,22 @@
           "name": {
             "zh": "钢化你心",
             "en": "钢化你心"
+          },
+          "priority": 5
+        },
+        {
+          "id": "1029",
+          "metaId": "1029",
+          "iconFile": "EtherealWeapon_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/EtherealWeapon_large.png",
+            "source": "opgg",
+            "id": "1029",
+            "file": "EtherealWeapon_large.png"
+          },
+          "name": {
+            "zh": "虚幻武器",
+            "en": "虚幻武器"
           },
           "priority": 6
         },
@@ -1963,7 +1963,7 @@
       "tierLabel": "S",
       "rank": 5,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kayle/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -2459,7 +2459,7 @@
       "tierLabel": "S",
       "rank": 6,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/masteryi/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -2955,7 +2955,7 @@
       "tierLabel": "S",
       "rank": 7,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/alistar/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -3473,7 +3473,7 @@
       "tierLabel": "S",
       "rank": 8,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/sona/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -4013,7 +4013,7 @@
       "tierLabel": "A",
       "rank": 9,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/xinzhao/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -4129,22 +4129,6 @@
           "priority": 7
         },
         {
-          "id": "2009",
-          "metaId": "2009",
-          "iconFile": "Zealot_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Zealot_large.png",
-            "source": "opgg",
-            "id": "2009",
-            "file": "Zealot_large.png"
-          },
-          "name": {
-            "zh": "狂热者",
-            "en": "狂热者"
-          },
-          "priority": 8
-        },
-        {
           "id": "3085",
           "metaId": "3085",
           "iconFile": "GenericAbilityAugmentIcon_Gold.png",
@@ -4157,6 +4141,22 @@
           "name": {
             "zh": "灵魂乐流",
             "en": "灵魂乐流"
+          },
+          "priority": 8
+        },
+        {
+          "id": "2009",
+          "metaId": "2009",
+          "iconFile": "Zealot_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Zealot_large.png",
+            "source": "opgg",
+            "id": "2009",
+            "file": "Zealot_large.png"
+          },
+          "name": {
+            "zh": "狂热者",
+            "en": "狂热者"
           },
           "priority": 9
         },
@@ -4509,7 +4509,7 @@
       "tierLabel": "A",
       "rank": 10,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ryze/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -5060,7 +5060,7 @@
       "tierLabel": "A",
       "rank": 11,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/galio/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -5567,7 +5567,7 @@
       "tierLabel": "A",
       "rank": 12,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/lillia/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -6063,7 +6063,7 @@
       "tierLabel": "A",
       "rank": 13,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/drmundo/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -6472,7 +6472,7 @@
       "tierLabel": "A",
       "rank": 14,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/yasuo/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -6946,7 +6946,7 @@
       "tierLabel": "A",
       "rank": 15,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/sett/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -7431,7 +7431,7 @@
       "tierLabel": "A",
       "rank": 16,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/vayne/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -7916,7 +7916,7 @@
       "tierLabel": "A",
       "rank": 17,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ekko/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -8390,7 +8390,7 @@
       "tierLabel": "A",
       "rank": 18,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ahri/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -8853,7 +8853,7 @@
       "tierLabel": "A",
       "rank": 19,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/aurelionsol/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -8953,22 +8953,6 @@
           "priority": 6
         },
         {
-          "id": "1151",
-          "metaId": "1151",
-          "iconFile": "GenericAbilityAugmentIcon_Gold.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
-            "source": "opgg",
-            "id": "1151",
-            "file": "GenericAbilityAugmentIcon_Gold.png"
-          },
-          "name": {
-            "zh": "面包和奶酪",
-            "en": "面包和奶酪"
-          },
-          "priority": 7
-        },
-        {
           "id": "1048",
           "metaId": "1048",
           "iconFile": "JeweledGauntlet_large.png",
@@ -8981,6 +8965,22 @@
           "name": {
             "zh": "珠光护手",
             "en": "珠光护手"
+          },
+          "priority": 7
+        },
+        {
+          "id": "1151",
+          "metaId": "1151",
+          "iconFile": "GenericAbilityAugmentIcon_Gold.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
+            "source": "opgg",
+            "id": "1151",
+            "file": "GenericAbilityAugmentIcon_Gold.png"
+          },
+          "name": {
+            "zh": "面包和奶酪",
+            "en": "面包和奶酪"
           },
           "priority": 8
         },
@@ -9360,7 +9360,7 @@
       "tierLabel": "A",
       "rank": 20,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/trundle/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -9476,22 +9476,6 @@
           "priority": 7
         },
         {
-          "id": "3085",
-          "metaId": "3085",
-          "iconFile": "GenericAbilityAugmentIcon_Gold.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
-            "source": "opgg",
-            "id": "3085",
-            "file": "GenericAbilityAugmentIcon_Gold.png"
-          },
-          "name": {
-            "zh": "灵魂乐流",
-            "en": "灵魂乐流"
-          },
-          "priority": 8
-        },
-        {
           "id": "3176",
           "metaId": "3176",
           "iconFile": "545598f858b42c9d.png",
@@ -9504,6 +9488,22 @@
           "name": {
             "zh": "强化!",
             "en": "强化!"
+          },
+          "priority": 8
+        },
+        {
+          "id": "3085",
+          "metaId": "3085",
+          "iconFile": "GenericAbilityAugmentIcon_Gold.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
+            "source": "opgg",
+            "id": "3085",
+            "file": "GenericAbilityAugmentIcon_Gold.png"
+          },
+          "name": {
+            "zh": "灵魂乐流",
+            "en": "灵魂乐流"
           },
           "priority": 9
         },
@@ -9856,7 +9856,7 @@
       "tierLabel": "A",
       "rank": 21,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/yuumi/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -9940,22 +9940,6 @@
           "priority": 5
         },
         {
-          "id": "1301",
-          "metaId": "1301",
-          "iconFile": "SlowActingPainkillers_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/SlowActingPainkillers_large.png",
-            "source": "opgg",
-            "id": "1301",
-            "file": "SlowActingPainkillers_large.png"
-          },
-          "name": {
-            "zh": "神圣干预",
-            "en": "神圣干预"
-          },
-          "priority": 6
-        },
-        {
           "id": "2104",
           "metaId": "2104",
           "iconFile": "SpiritBomb_large.png",
@@ -9968,6 +9952,22 @@
           "name": {
             "zh": "灵魄炸弹",
             "en": "灵魄炸弹"
+          },
+          "priority": 6
+        },
+        {
+          "id": "1301",
+          "metaId": "1301",
+          "iconFile": "SlowActingPainkillers_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/SlowActingPainkillers_large.png",
+            "source": "opgg",
+            "id": "1301",
+            "file": "SlowActingPainkillers_large.png"
+          },
+          "name": {
+            "zh": "神圣干预",
+            "en": "神圣干预"
           },
           "priority": 7
         },
@@ -10308,7 +10308,7 @@
       "tierLabel": "A",
       "rank": 22,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/yunara/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -10782,7 +10782,7 @@
       "tierLabel": "A",
       "rank": 23,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/seraphine/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -11289,7 +11289,7 @@
       "tierLabel": "A",
       "rank": 24,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/hwei/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -11752,7 +11752,7 @@
       "tierLabel": "A",
       "rank": 25,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/janna/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -12265,7 +12265,7 @@
       "tierLabel": "A",
       "rank": 26,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/rell/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -12333,22 +12333,6 @@
           "priority": 4
         },
         {
-          "id": "1018",
-          "metaId": "1018",
-          "iconFile": "CourageOfTheColossus_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CourageOfTheColossus_large.png",
-            "source": "opgg",
-            "id": "1018",
-            "file": "CourageOfTheColossus_large.png"
-          },
-          "name": {
-            "zh": "巨像的勇气",
-            "en": "巨像的勇气"
-          },
-          "priority": 5
-        },
-        {
           "id": "1181",
           "metaId": "1181",
           "iconFile": "HeavyHitter_large.png",
@@ -12361,6 +12345,22 @@
           "name": {
             "zh": "重量级打击手",
             "en": "重量级打击手"
+          },
+          "priority": 5
+        },
+        {
+          "id": "1018",
+          "metaId": "1018",
+          "iconFile": "CourageOfTheColossus_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CourageOfTheColossus_large.png",
+            "source": "opgg",
+            "id": "1018",
+            "file": "CourageOfTheColossus_large.png"
+          },
+          "name": {
+            "zh": "巨像的勇气",
+            "en": "巨像的勇气"
           },
           "priority": 6
         },
@@ -12745,7 +12745,7 @@
       "tierLabel": "A",
       "rank": 27,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/leona/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -12781,22 +12781,6 @@
           "priority": 2
         },
         {
-          "id": "1018",
-          "metaId": "1018",
-          "iconFile": "CourageOfTheColossus_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CourageOfTheColossus_large.png",
-            "source": "opgg",
-            "id": "1018",
-            "file": "CourageOfTheColossus_large.png"
-          },
-          "name": {
-            "zh": "巨像的勇气",
-            "en": "巨像的勇气"
-          },
-          "priority": 3
-        },
-        {
           "id": "3263",
           "metaId": "3263",
           "iconFile": "3ca461258ceb116d.png",
@@ -12809,6 +12793,22 @@
           "name": {
             "zh": "超坚定风采",
             "en": "超坚定风采"
+          },
+          "priority": 3
+        },
+        {
+          "id": "1018",
+          "metaId": "1018",
+          "iconFile": "CourageOfTheColossus_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CourageOfTheColossus_large.png",
+            "source": "opgg",
+            "id": "1018",
+            "file": "CourageOfTheColossus_large.png"
+          },
+          "name": {
+            "zh": "巨像的勇气",
+            "en": "巨像的勇气"
           },
           "priority": 4
         },
@@ -13252,7 +13252,7 @@
       "tierLabel": "A",
       "rank": 28,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/graves/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -13759,7 +13759,7 @@
       "tierLabel": "A",
       "rank": 29,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/viktor/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "partial",
       "augments": [
         {
@@ -14199,7 +14199,7 @@
       "tierLabel": "A",
       "rank": 30,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/maokai/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -14219,22 +14219,6 @@
           "priority": 1
         },
         {
-          "id": "3049",
-          "metaId": "3049",
-          "iconFile": "a5f7fc50c1b61b38.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
-            "source": "opgg",
-            "id": "3049",
-            "file": "a5f7fc50c1b61b38.png"
-          },
-          "name": {
-            "zh": "装甲冲击",
-            "en": "装甲冲击"
-          },
-          "priority": 2
-        },
-        {
           "id": "2077",
           "metaId": "2077",
           "iconFile": "UpgradeHubris_large.png",
@@ -14247,6 +14231,22 @@
           "name": {
             "zh": "贪欲束缚",
             "en": "贪欲束缚"
+          },
+          "priority": 2
+        },
+        {
+          "id": "3049",
+          "metaId": "3049",
+          "iconFile": "a5f7fc50c1b61b38.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
+            "source": "opgg",
+            "id": "3049",
+            "file": "a5f7fc50c1b61b38.png"
+          },
+          "name": {
+            "zh": "装甲冲击",
+            "en": "装甲冲击"
           },
           "priority": 3
         },
@@ -14673,7 +14673,7 @@
       "tierLabel": "A",
       "rank": 31,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/thresh/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -15191,7 +15191,7 @@
       "tierLabel": "A",
       "rank": 32,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/fiora/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -15720,7 +15720,7 @@
       "tierLabel": "A",
       "rank": 33,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/poppy/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -16227,7 +16227,7 @@
       "tierLabel": "A",
       "rank": 34,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/corki/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -16745,7 +16745,7 @@
       "tierLabel": "A",
       "rank": 35,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/viego/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -17219,7 +17219,7 @@
       "tierLabel": "B",
       "rank": 36,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/singed/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -17574,7 +17574,7 @@
       "tierLabel": "B",
       "rank": 37,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/belveth/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -17994,7 +17994,7 @@
       "tierLabel": "B",
       "rank": 38,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kassadin/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -18485,7 +18485,7 @@
       "tierLabel": "B",
       "rank": 39,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/zaahen/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -18970,7 +18970,7 @@
       "tierLabel": "B",
       "rank": 40,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/gangplank/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -19455,7 +19455,7 @@
       "tierLabel": "B",
       "rank": 41,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ambessa/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -19864,7 +19864,7 @@
       "tierLabel": "B",
       "rank": 42,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/gwen/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -20349,7 +20349,7 @@
       "tierLabel": "B",
       "rank": 43,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/volibear/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -20465,22 +20465,6 @@
           "priority": 7
         },
         {
-          "id": "3049",
-          "metaId": "3049",
-          "iconFile": "a5f7fc50c1b61b38.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
-            "source": "opgg",
-            "id": "3049",
-            "file": "a5f7fc50c1b61b38.png"
-          },
-          "name": {
-            "zh": "装甲冲击",
-            "en": "装甲冲击"
-          },
-          "priority": 8
-        },
-        {
           "id": "2009",
           "metaId": "2009",
           "iconFile": "Zealot_large.png",
@@ -20493,6 +20477,22 @@
           "name": {
             "zh": "狂热者",
             "en": "狂热者"
+          },
+          "priority": 8
+        },
+        {
+          "id": "3049",
+          "metaId": "3049",
+          "iconFile": "a5f7fc50c1b61b38.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
+            "source": "opgg",
+            "id": "3049",
+            "file": "a5f7fc50c1b61b38.png"
+          },
+          "name": {
+            "zh": "装甲冲击",
+            "en": "装甲冲击"
           },
           "priority": 9
         },
@@ -20834,7 +20834,7 @@
       "tierLabel": "B",
       "rank": 44,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/pantheon/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -21374,7 +21374,7 @@
       "tierLabel": "B",
       "rank": 45,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/shyvana/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -21859,7 +21859,7 @@
       "tierLabel": "B",
       "rank": 46,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/milio/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -21959,22 +21959,6 @@
           "priority": 6
         },
         {
-          "id": "1076",
-          "metaId": "1076",
-          "iconFile": "SonicBoom_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/SonicBoom_large.png",
-            "source": "opgg",
-            "id": "1076",
-            "file": "SonicBoom_large.png"
-          },
-          "name": {
-            "zh": "天音爆",
-            "en": "天音爆"
-          },
-          "priority": 7
-        },
-        {
           "id": "2004",
           "metaId": "2004",
           "iconFile": "EmpoweredByTheFaithful_large.png",
@@ -21987,6 +21971,22 @@
           "name": {
             "zh": "信念者的强化",
             "en": "信念者的强化"
+          },
+          "priority": 7
+        },
+        {
+          "id": "1076",
+          "metaId": "1076",
+          "iconFile": "SonicBoom_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/SonicBoom_large.png",
+            "source": "opgg",
+            "id": "1076",
+            "file": "SonicBoom_large.png"
+          },
+          "name": {
+            "zh": "天音爆",
+            "en": "天音爆"
           },
           "priority": 8
         },
@@ -22317,7 +22317,7 @@
       "tierLabel": "B",
       "rank": 47,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/smolder/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -22824,7 +22824,7 @@
       "tierLabel": "B",
       "rank": 48,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/nasus/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -22956,22 +22956,6 @@
           "priority": 8
         },
         {
-          "id": "1115",
-          "metaId": "1115",
-          "iconFile": "ScopiestWeapons_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ScopiestWeapons_large.png",
-            "source": "opgg",
-            "id": "1115",
-            "file": "ScopiestWeapons_large.png"
-          },
-          "name": {
-            "zh": "最万用的瞄准镜",
-            "en": "最万用的瞄准镜"
-          },
-          "priority": 9
-        },
-        {
           "id": "3176",
           "metaId": "3176",
           "iconFile": "545598f858b42c9d.png",
@@ -22984,6 +22968,22 @@
           "name": {
             "zh": "强化!",
             "en": "强化!"
+          },
+          "priority": 9
+        },
+        {
+          "id": "1115",
+          "metaId": "1115",
+          "iconFile": "ScopiestWeapons_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ScopiestWeapons_large.png",
+            "source": "opgg",
+            "id": "1115",
+            "file": "ScopiestWeapons_large.png"
+          },
+          "name": {
+            "zh": "最万用的瞄准镜",
+            "en": "最万用的瞄准镜"
           },
           "priority": 10
         }
@@ -23233,7 +23233,7 @@
       "tierLabel": "B",
       "rank": 49,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/shen/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -23718,7 +23718,7 @@
       "tierLabel": "B",
       "rank": 50,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/aurora/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -24209,7 +24209,7 @@
       "tierLabel": "B",
       "rank": 51,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/sylas/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -24683,7 +24683,7 @@
       "tierLabel": "B",
       "rank": 52,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/velkoz/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -24815,22 +24815,6 @@
           "priority": 8
         },
         {
-          "id": "1097",
-          "metaId": "1097",
-          "iconFile": "WitchfulThinking_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/WitchfulThinking_large.png",
-            "source": "opgg",
-            "id": "1097",
-            "file": "WitchfulThinking_large.png"
-          },
-          "name": {
-            "zh": "巫师式思考",
-            "en": "巫师式思考"
-          },
-          "priority": 9
-        },
-        {
           "id": "1105",
           "metaId": "1105",
           "iconFile": "Homeguard_large.png",
@@ -24843,6 +24827,22 @@
           "name": {
             "zh": "家园卫士",
             "en": "家园卫士"
+          },
+          "priority": 9
+        },
+        {
+          "id": "1097",
+          "metaId": "1097",
+          "iconFile": "WitchfulThinking_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/WitchfulThinking_large.png",
+            "source": "opgg",
+            "id": "1097",
+            "file": "WitchfulThinking_large.png"
+          },
+          "name": {
+            "zh": "巫师式思考",
+            "en": "巫师式思考"
           },
           "priority": 10
         }
@@ -25130,7 +25130,7 @@
       "tierLabel": "B",
       "rank": 53,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/zilean/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -25182,22 +25182,6 @@
           "priority": 3
         },
         {
-          "id": "1373",
-          "metaId": "1373",
-          "iconFile": "ShrinkEngine_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ShrinkEngine_large.png",
-            "source": "opgg",
-            "id": "1373",
-            "file": "ShrinkEngine_large.png"
-          },
-          "name": {
-            "zh": "缩小引擎",
-            "en": "缩小引擎"
-          },
-          "priority": 4
-        },
-        {
           "id": "2018",
           "metaId": "2018",
           "iconFile": "PuristCaster_large.png",
@@ -25210,6 +25194,22 @@
           "name": {
             "zh": "纯粹主义者 - 术师",
             "en": "纯粹主义者 - 术师"
+          },
+          "priority": 4
+        },
+        {
+          "id": "1373",
+          "metaId": "1373",
+          "iconFile": "ShrinkEngine_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ShrinkEngine_large.png",
+            "source": "opgg",
+            "id": "1373",
+            "file": "ShrinkEngine_large.png"
+          },
+          "name": {
+            "zh": "缩小引擎",
+            "en": "缩小引擎"
           },
           "priority": 5
         },
@@ -25637,7 +25637,7 @@
       "tierLabel": "B",
       "rank": 54,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/draven/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -26155,7 +26155,7 @@
       "tierLabel": "B",
       "rank": 55,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/rengar/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -26673,7 +26673,7 @@
       "tierLabel": "B",
       "rank": 56,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/sivir/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -26789,22 +26789,6 @@
           "priority": 7
         },
         {
-          "id": "3085",
-          "metaId": "3085",
-          "iconFile": "GenericAbilityAugmentIcon_Gold.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
-            "source": "opgg",
-            "id": "3085",
-            "file": "GenericAbilityAugmentIcon_Gold.png"
-          },
-          "name": {
-            "zh": "灵魂乐流",
-            "en": "灵魂乐流"
-          },
-          "priority": 8
-        },
-        {
           "id": "3131",
           "metaId": "3131",
           "iconFile": "dd999552367027e8.png",
@@ -26817,6 +26801,22 @@
           "name": {
             "zh": "屹立不倒",
             "en": "屹立不倒"
+          },
+          "priority": 8
+        },
+        {
+          "id": "3085",
+          "metaId": "3085",
+          "iconFile": "GenericAbilityAugmentIcon_Gold.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Gold.png",
+            "source": "opgg",
+            "id": "3085",
+            "file": "GenericAbilityAugmentIcon_Gold.png"
+          },
+          "name": {
+            "zh": "灵魂乐流",
+            "en": "灵魂乐流"
           },
           "priority": 9
         },
@@ -27147,7 +27147,7 @@
       "tierLabel": "B",
       "rank": 57,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/zyra/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -27610,7 +27610,7 @@
       "tierLabel": "B",
       "rank": 58,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/tryndamere/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -28095,7 +28095,7 @@
       "tierLabel": "B",
       "rank": 59,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/syndra/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -28558,7 +28558,7 @@
       "tierLabel": "B",
       "rank": 60,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ivern/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -29022,7 +29022,7 @@
       "tierLabel": "B",
       "rank": 61,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/nautilus/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -29540,7 +29540,7 @@
       "tierLabel": "B",
       "rank": 62,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/heimerdinger/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -29987,7 +29987,7 @@
       "tierLabel": "B",
       "rank": 63,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/xerath/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -30450,7 +30450,7 @@
       "tierLabel": "B",
       "rank": 64,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/monkeyking/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -30924,7 +30924,7 @@
       "tierLabel": "B",
       "rank": 65,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/yone/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -30992,22 +30992,6 @@
           "priority": 4
         },
         {
-          "id": "1022",
-          "metaId": "1022",
-          "iconFile": "Deft_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Deft_large.png",
-            "source": "opgg",
-            "id": "1022",
-            "file": "Deft_large.png"
-          },
-          "name": {
-            "zh": "灵巧",
-            "en": "灵巧"
-          },
-          "priority": 5
-        },
-        {
           "id": "1058",
           "metaId": "1058",
           "iconFile": "MysticPunch_large.png",
@@ -31020,6 +31004,22 @@
           "name": {
             "zh": "秘术冲拳",
             "en": "秘术冲拳"
+          },
+          "priority": 5
+        },
+        {
+          "id": "1022",
+          "metaId": "1022",
+          "iconFile": "Deft_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Deft_large.png",
+            "source": "opgg",
+            "id": "1022",
+            "file": "Deft_large.png"
+          },
+          "name": {
+            "zh": "灵巧",
+            "en": "灵巧"
           },
           "priority": 6
         },
@@ -31409,7 +31409,7 @@
       "tierLabel": "B",
       "rank": 66,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/malzahar/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -31541,22 +31541,6 @@
           "priority": 8
         },
         {
-          "id": "1390",
-          "metaId": "1390",
-          "iconFile": "ARAM_PhenomenalEvil_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ARAM_PhenomenalEvil_large.png",
-            "source": "opgg",
-            "id": "1390",
-            "file": "ARAM_PhenomenalEvil_large.png"
-          },
-          "name": {
-            "zh": "超凡邪恶",
-            "en": "超凡邪恶"
-          },
-          "priority": 9
-        },
-        {
           "id": "1048",
           "metaId": "1048",
           "iconFile": "JeweledGauntlet_large.png",
@@ -31569,6 +31553,22 @@
           "name": {
             "zh": "珠光护手",
             "en": "珠光护手"
+          },
+          "priority": 9
+        },
+        {
+          "id": "1390",
+          "metaId": "1390",
+          "iconFile": "ARAM_PhenomenalEvil_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ARAM_PhenomenalEvil_large.png",
+            "source": "opgg",
+            "id": "1390",
+            "file": "ARAM_PhenomenalEvil_large.png"
+          },
+          "name": {
+            "zh": "超凡邪恶",
+            "en": "超凡邪恶"
           },
           "priority": 10
         }
@@ -31905,7 +31905,7 @@
       "tierLabel": "B",
       "rank": 67,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/taric/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -32276,7 +32276,7 @@
       "tierLabel": "B",
       "rank": 68,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kalista/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -32360,22 +32360,6 @@
           "priority": 5
         },
         {
-          "id": "1063",
-          "metaId": "1063",
-          "iconFile": "OutlawsGrit_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/OutlawsGrit_large.png",
-            "source": "opgg",
-            "id": "1063",
-            "file": "OutlawsGrit_large.png"
-          },
-          "name": {
-            "zh": "狂徒豪气",
-            "en": "狂徒豪气"
-          },
-          "priority": 6
-        },
-        {
           "id": "1022",
           "metaId": "1022",
           "iconFile": "Deft_large.png",
@@ -32388,6 +32372,22 @@
           "name": {
             "zh": "灵巧",
             "en": "灵巧"
+          },
+          "priority": 6
+        },
+        {
+          "id": "1063",
+          "metaId": "1063",
+          "iconFile": "OutlawsGrit_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/OutlawsGrit_large.png",
+            "source": "opgg",
+            "id": "1063",
+            "file": "OutlawsGrit_large.png"
+          },
+          "name": {
+            "zh": "狂徒豪气",
+            "en": "狂徒豪气"
           },
           "priority": 7
         },
@@ -32761,7 +32761,7 @@
       "tierLabel": "B",
       "rank": 69,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/jinx/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -32861,22 +32861,6 @@
           "priority": 6
         },
         {
-          "id": "1115",
-          "metaId": "1115",
-          "iconFile": "ScopiestWeapons_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ScopiestWeapons_large.png",
-            "source": "opgg",
-            "id": "1115",
-            "file": "ScopiestWeapons_large.png"
-          },
-          "name": {
-            "zh": "最万用的瞄准镜",
-            "en": "最万用的瞄准镜"
-          },
-          "priority": 7
-        },
-        {
           "id": "3123",
           "metaId": "3123",
           "iconFile": "GenericAbilityAugmentIcon_Gold.png",
@@ -32889,6 +32873,22 @@
           "name": {
             "zh": "珠光手镯",
             "en": "珠光手镯"
+          },
+          "priority": 7
+        },
+        {
+          "id": "1115",
+          "metaId": "1115",
+          "iconFile": "ScopiestWeapons_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ScopiestWeapons_large.png",
+            "source": "opgg",
+            "id": "1115",
+            "file": "ScopiestWeapons_large.png"
+          },
+          "name": {
+            "zh": "最万用的瞄准镜",
+            "en": "最万用的瞄准镜"
           },
           "priority": 8
         },
@@ -33224,7 +33224,7 @@
       "tierLabel": "B",
       "rank": 70,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/aphelios/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -33244,22 +33244,6 @@
           "priority": 1
         },
         {
-          "id": "1071",
-          "metaId": "1071",
-          "iconFile": "ScopierWeapons_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ScopierWeapons_large.png",
-            "source": "opgg",
-            "id": "1071",
-            "file": "ScopierWeapons_large.png"
-          },
-          "name": {
-            "zh": "更万用的瞄准镜",
-            "en": "更万用的瞄准镜"
-          },
-          "priority": 2
-        },
-        {
           "id": "1336",
           "metaId": "1336",
           "iconFile": "UpgradeIE_large.png",
@@ -33272,6 +33256,22 @@
           "name": {
             "zh": "升级：无尽之刃",
             "en": "升级：无尽之刃"
+          },
+          "priority": 2
+        },
+        {
+          "id": "1071",
+          "metaId": "1071",
+          "iconFile": "ScopierWeapons_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ScopierWeapons_large.png",
+            "source": "opgg",
+            "id": "1071",
+            "file": "ScopierWeapons_large.png"
+          },
+          "name": {
+            "zh": "更万用的瞄准镜",
+            "en": "更万用的瞄准镜"
           },
           "priority": 3
         },
@@ -33742,7 +33742,7 @@
       "tierLabel": "B",
       "rank": 71,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/rumble/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -34205,7 +34205,7 @@
       "tierLabel": "B",
       "rank": 72,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/annie/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -34679,7 +34679,7 @@
       "tierLabel": "B",
       "rank": 73,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/irelia/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -35186,7 +35186,7 @@
       "tierLabel": "B",
       "rank": 74,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/sion/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -35633,7 +35633,7 @@
       "tierLabel": "B",
       "rank": 75,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/zed/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -35701,22 +35701,6 @@
           "priority": 4
         },
         {
-          "id": "1211",
-          "metaId": "1211",
-          "iconFile": "ItsKillingTime_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ItsKillingTime_large.png",
-            "source": "opgg",
-            "id": "1211",
-            "file": "ItsKillingTime_large.png"
-          },
-          "name": {
-            "zh": "杀戮时间到了",
-            "en": "杀戮时间到了"
-          },
-          "priority": 5
-        },
-        {
           "id": "2083",
           "metaId": "2083",
           "iconFile": "QuestBurstingTeeth_large.png",
@@ -35729,6 +35713,22 @@
           "name": {
             "zh": "牙仙子",
             "en": "牙仙子"
+          },
+          "priority": 5
+        },
+        {
+          "id": "1211",
+          "metaId": "1211",
+          "iconFile": "ItsKillingTime_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ItsKillingTime_large.png",
+            "source": "opgg",
+            "id": "1211",
+            "file": "ItsKillingTime_large.png"
+          },
+          "name": {
+            "zh": "杀戮时间到了",
+            "en": "杀戮时间到了"
           },
           "priority": 6
         },
@@ -36140,7 +36140,7 @@
       "tierLabel": "B",
       "rank": 76,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/nilah/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -36576,7 +36576,7 @@
       "tierLabel": "B",
       "rank": 77,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/caitlyn/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -37050,7 +37050,7 @@
       "tierLabel": "B",
       "rank": 78,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/azir/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -37535,7 +37535,7 @@
       "tierLabel": "B",
       "rank": 79,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/taliyah/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -37998,7 +37998,7 @@
       "tierLabel": "B",
       "rank": 80,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/renata/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -38018,22 +38018,6 @@
           "priority": 1
         },
         {
-          "id": "1068",
-          "metaId": "1068",
-          "iconFile": "Recursion_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Recursion_large.png",
-            "source": "opgg",
-            "id": "1068",
-            "file": "Recursion_large.png"
-          },
-          "name": {
-            "zh": "循环往复",
-            "en": "循环往复"
-          },
-          "priority": 2
-        },
-        {
           "id": "3055",
           "metaId": "3055",
           "iconFile": "Zealot_large.png",
@@ -38046,6 +38030,22 @@
           "name": {
             "zh": "终极循环往复",
             "en": "终极循环往复"
+          },
+          "priority": 2
+        },
+        {
+          "id": "1068",
+          "metaId": "1068",
+          "iconFile": "Recursion_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Recursion_large.png",
+            "source": "opgg",
+            "id": "1068",
+            "file": "Recursion_large.png"
+          },
+          "name": {
+            "zh": "循环往复",
+            "en": "循环往复"
           },
           "priority": 3
         },
@@ -38505,7 +38505,7 @@
       "tierLabel": "B",
       "rank": 81,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/talon/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -39012,7 +39012,7 @@
       "tierLabel": "B",
       "rank": 82,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/nami/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -39552,7 +39552,7 @@
       "tierLabel": "B",
       "rank": 83,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kled/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "partial",
       "augments": [
         {
@@ -39684,22 +39684,6 @@
           "priority": 8
         },
         {
-          "id": "2141",
-          "metaId": "2141",
-          "iconFile": "UltraHydra_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UltraHydra_large.png",
-            "source": "opgg",
-            "id": "2141",
-            "file": "UltraHydra_large.png"
-          },
-          "name": {
-            "zh": "终极九头蛇",
-            "en": "终极九头蛇"
-          },
-          "priority": 9
-        },
-        {
           "id": "2091",
           "metaId": "2091",
           "iconFile": "EndlessDecimate_large.png",
@@ -39712,6 +39696,22 @@
           "name": {
             "zh": "无尽大杀四方",
             "en": "无尽大杀四方"
+          },
+          "priority": 9
+        },
+        {
+          "id": "2141",
+          "metaId": "2141",
+          "iconFile": "UltraHydra_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UltraHydra_large.png",
+            "source": "opgg",
+            "id": "2141",
+            "file": "UltraHydra_large.png"
+          },
+          "name": {
+            "zh": "终极九头蛇",
+            "en": "终极九头蛇"
           },
           "priority": 10
         }
@@ -39807,7 +39807,7 @@
       "tierLabel": "B",
       "rank": 84,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/jax/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -39891,22 +39891,6 @@
           "priority": 5
         },
         {
-          "id": "2157",
-          "metaId": "2157",
-          "iconFile": "UpgradeDeathDance_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeDeathDance_large.png",
-            "source": "opgg",
-            "id": "2157",
-            "file": "UpgradeDeathDance_large.png"
-          },
-          "name": {
-            "zh": "升级：死亡之舞",
-            "en": "升级：死亡之舞"
-          },
-          "priority": 6
-        },
-        {
           "id": "3116",
           "metaId": "3116",
           "iconFile": "02352f66caf65576.png",
@@ -39919,6 +39903,22 @@
           "name": {
             "zh": "将他们放倒倒倒",
             "en": "将他们放倒倒倒"
+          },
+          "priority": 6
+        },
+        {
+          "id": "2157",
+          "metaId": "2157",
+          "iconFile": "UpgradeDeathDance_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeDeathDance_large.png",
+            "source": "opgg",
+            "id": "2157",
+            "file": "UpgradeDeathDance_large.png"
+          },
+          "name": {
+            "zh": "升级：死亡之舞",
+            "en": "升级：死亡之舞"
           },
           "priority": 7
         },
@@ -40292,7 +40292,7 @@
       "tierLabel": "B",
       "rank": 85,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/reksai/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -40344,22 +40344,6 @@
           "priority": 3
         },
         {
-          "id": "3129",
-          "metaId": "3129",
-          "iconFile": "95f30f90506d6bda.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/95f30f90506d6bda.png",
-            "source": "opgg",
-            "id": "3129",
-            "file": "95f30f90506d6bda.png"
-          },
-          "name": {
-            "zh": "吸元秘术",
-            "en": "吸元秘术"
-          },
-          "priority": 4
-        },
-        {
           "id": "1041",
           "metaId": "1041",
           "iconFile": "Goliath_large.png",
@@ -40372,6 +40356,22 @@
           "name": {
             "zh": "歌利亚巨人",
             "en": "歌利亚巨人"
+          },
+          "priority": 4
+        },
+        {
+          "id": "3129",
+          "metaId": "3129",
+          "iconFile": "95f30f90506d6bda.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/95f30f90506d6bda.png",
+            "source": "opgg",
+            "id": "3129",
+            "file": "95f30f90506d6bda.png"
+          },
+          "name": {
+            "zh": "吸元秘术",
+            "en": "吸元秘术"
           },
           "priority": 5
         },
@@ -40424,22 +40424,6 @@
           "priority": 8
         },
         {
-          "id": "3131",
-          "metaId": "3131",
-          "iconFile": "dd999552367027e8.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/dd999552367027e8.png",
-            "source": "opgg",
-            "id": "3131",
-            "file": "dd999552367027e8.png"
-          },
-          "name": {
-            "zh": "屹立不倒",
-            "en": "屹立不倒"
-          },
-          "priority": 9
-        },
-        {
           "id": "2091",
           "metaId": "2091",
           "iconFile": "EndlessDecimate_large.png",
@@ -40452,6 +40436,22 @@
           "name": {
             "zh": "无尽大杀四方",
             "en": "无尽大杀四方"
+          },
+          "priority": 9
+        },
+        {
+          "id": "3176",
+          "metaId": "3176",
+          "iconFile": "545598f858b42c9d.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/545598f858b42c9d.png",
+            "source": "opgg",
+            "id": "3176",
+            "file": "545598f858b42c9d.png"
+          },
+          "name": {
+            "zh": "强化!",
+            "en": "强化!"
           },
           "priority": 10
         }
@@ -40745,7 +40745,7 @@
       "tierLabel": "B",
       "rank": 86,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/soraka/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -41263,7 +41263,7 @@
       "tierLabel": "B",
       "rank": 87,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/missfortune/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -41347,22 +41347,6 @@
           "priority": 5
         },
         {
-          "id": "3086",
-          "metaId": "3086",
-          "iconFile": "a6608343a68ebf86.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a6608343a68ebf86.png",
-            "source": "opgg",
-            "id": "3086",
-            "file": "a6608343a68ebf86.png"
-          },
-          "name": {
-            "zh": "小蜜蜂！！！",
-            "en": "小蜜蜂！！！"
-          },
-          "priority": 6
-        },
-        {
           "id": "1373",
           "metaId": "1373",
           "iconFile": "ShrinkEngine_large.png",
@@ -41375,6 +41359,22 @@
           "name": {
             "zh": "缩小引擎",
             "en": "缩小引擎"
+          },
+          "priority": 6
+        },
+        {
+          "id": "3086",
+          "metaId": "3086",
+          "iconFile": "a6608343a68ebf86.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a6608343a68ebf86.png",
+            "source": "opgg",
+            "id": "3086",
+            "file": "a6608343a68ebf86.png"
+          },
+          "name": {
+            "zh": "小蜜蜂！！！",
+            "en": "小蜜蜂！！！"
           },
           "priority": 7
         },
@@ -41759,7 +41759,7 @@
       "tierLabel": "B",
       "rank": 88,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/darius/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -42244,7 +42244,7 @@
       "tierLabel": "B",
       "rank": 89,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/evelynn/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "partial",
       "augments": [
         {
@@ -42360,22 +42360,6 @@
           "priority": 7
         },
         {
-          "id": "1084",
-          "metaId": "1084",
-          "iconFile": "ThreadTheNeedle_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ThreadTheNeedle_large.png",
-            "source": "opgg",
-            "id": "1084",
-            "file": "ThreadTheNeedle_large.png"
-          },
-          "name": {
-            "zh": "穿针引线",
-            "en": "穿针引线"
-          },
-          "priority": 8
-        },
-        {
           "id": "1238",
           "metaId": "1238",
           "iconFile": "TransmutePrismatic_large.png",
@@ -42388,6 +42372,22 @@
           "name": {
             "zh": "质变：棱彩阶",
             "en": "质变：棱彩阶"
+          },
+          "priority": 8
+        },
+        {
+          "id": "1084",
+          "metaId": "1084",
+          "iconFile": "ThreadTheNeedle_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ThreadTheNeedle_large.png",
+            "source": "opgg",
+            "id": "1084",
+            "file": "ThreadTheNeedle_large.png"
+          },
+          "name": {
+            "zh": "穿针引线",
+            "en": "穿针引线"
           },
           "priority": 9
         },
@@ -42472,7 +42472,7 @@
       "tierLabel": "B",
       "rank": 90,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/swain/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -42946,7 +42946,7 @@
       "tierLabel": "B",
       "rank": 91,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/zeri/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -43409,7 +43409,7 @@
       "tierLabel": "B",
       "rank": 92,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/briar/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "partial",
       "augments": [
         {
@@ -43557,18 +43557,18 @@
           "priority": 9
         },
         {
-          "id": "1041",
-          "metaId": "1041",
-          "iconFile": "Goliath_large.png",
+          "id": "2141",
+          "metaId": "2141",
+          "iconFile": "UltraHydra_large.png",
           "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Goliath_large.png",
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UltraHydra_large.png",
             "source": "opgg",
-            "id": "1041",
-            "file": "Goliath_large.png"
+            "id": "2141",
+            "file": "UltraHydra_large.png"
           },
           "name": {
-            "zh": "歌利亚巨人",
-            "en": "歌利亚巨人"
+            "zh": "终极九头蛇",
+            "en": "终极九头蛇"
           },
           "priority": 10
         }
@@ -43730,7 +43730,7 @@
       "tierLabel": "B",
       "rank": 93,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kayn/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -44215,7 +44215,7 @@
       "tierLabel": "B",
       "rank": 94,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/elise/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -44613,7 +44613,7 @@
       "tierLabel": "B",
       "rank": 95,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/warwick/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -44745,6 +44745,22 @@
           "priority": 8
         },
         {
+          "id": "3170",
+          "metaId": "3170",
+          "iconFile": "545598f858b42c9d.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/545598f858b42c9d.png",
+            "source": "opgg",
+            "id": "3170",
+            "file": "545598f858b42c9d.png"
+          },
+          "name": {
+            "zh": "重型",
+            "en": "重型"
+          },
+          "priority": 9
+        },
+        {
           "id": "3049",
           "metaId": "3049",
           "iconFile": "a5f7fc50c1b61b38.png",
@@ -44757,22 +44773,6 @@
           "name": {
             "zh": "装甲冲击",
             "en": "装甲冲击"
-          },
-          "priority": 9
-        },
-        {
-          "id": "2141",
-          "metaId": "2141",
-          "iconFile": "UltraHydra_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UltraHydra_large.png",
-            "source": "opgg",
-            "id": "2141",
-            "file": "UltraHydra_large.png"
-          },
-          "name": {
-            "zh": "终极九头蛇",
-            "en": "终极九头蛇"
           },
           "priority": 10
         }
@@ -44930,7 +44930,7 @@
       "tierLabel": "B",
       "rank": 96,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/yorick/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "partial",
       "augments": [
         {
@@ -45113,7 +45113,7 @@
       "tierLabel": "B",
       "rank": 97,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/olaf/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -45229,22 +45229,6 @@
           "priority": 7
         },
         {
-          "id": "1333",
-          "metaId": "1333",
-          "iconFile": "EscapePlan_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/EscapePlan_large.png",
-            "source": "opgg",
-            "id": "1333",
-            "file": "EscapePlan_large.png"
-          },
-          "name": {
-            "zh": "逃跑计划",
-            "en": "逃跑计划"
-          },
-          "priority": 8
-        },
-        {
           "id": "3116",
           "metaId": "3116",
           "iconFile": "02352f66caf65576.png",
@@ -45257,6 +45241,22 @@
           "name": {
             "zh": "将他们放倒倒倒",
             "en": "将他们放倒倒倒"
+          },
+          "priority": 8
+        },
+        {
+          "id": "1333",
+          "metaId": "1333",
+          "iconFile": "EscapePlan_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/EscapePlan_large.png",
+            "source": "opgg",
+            "id": "1333",
+            "file": "EscapePlan_large.png"
+          },
+          "name": {
+            "zh": "逃跑计划",
+            "en": "逃跑计划"
           },
           "priority": 9
         },
@@ -45598,7 +45598,7 @@
       "tierLabel": "B",
       "rank": 98,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/bard/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -46061,7 +46061,7 @@
       "tierLabel": "B",
       "rank": 99,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/vex/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -46519,7 +46519,7 @@
       "tierLabel": "B",
       "rank": 100,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/camille/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -46667,18 +46667,18 @@
           "priority": 9
         },
         {
-          "id": "2141",
-          "metaId": "2141",
-          "iconFile": "UltraHydra_large.png",
+          "id": "3176",
+          "metaId": "3176",
+          "iconFile": "545598f858b42c9d.png",
           "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UltraHydra_large.png",
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/545598f858b42c9d.png",
             "source": "opgg",
-            "id": "2141",
-            "file": "UltraHydra_large.png"
+            "id": "3176",
+            "file": "545598f858b42c9d.png"
           },
           "name": {
-            "zh": "终极九头蛇",
-            "en": "终极九头蛇"
+            "zh": "强化!",
+            "en": "强化!"
           },
           "priority": 10
         }
@@ -47004,7 +47004,7 @@
       "tierLabel": "B",
       "rank": 101,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/riven/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -47104,22 +47104,6 @@
           "priority": 6
         },
         {
-          "id": "2157",
-          "metaId": "2157",
-          "iconFile": "UpgradeDeathDance_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeDeathDance_large.png",
-            "source": "opgg",
-            "id": "2157",
-            "file": "UpgradeDeathDance_large.png"
-          },
-          "name": {
-            "zh": "升级：死亡之舞",
-            "en": "升级：死亡之舞"
-          },
-          "priority": 7
-        },
-        {
           "id": "3116",
           "metaId": "3116",
           "iconFile": "02352f66caf65576.png",
@@ -47133,7 +47117,7 @@
             "zh": "将他们放倒倒倒",
             "en": "将他们放倒倒倒"
           },
-          "priority": 8
+          "priority": 7
         },
         {
           "id": "1315",
@@ -47149,7 +47133,7 @@
             "zh": "快中求稳",
             "en": "快中求稳"
           },
-          "priority": 9
+          "priority": 8
         },
         {
           "id": "1007",
@@ -47164,6 +47148,22 @@
           "name": {
             "zh": "大力",
             "en": "大力"
+          },
+          "priority": 9
+        },
+        {
+          "id": "2077",
+          "metaId": "2077",
+          "iconFile": "UpgradeHubris_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeHubris_large.png",
+            "source": "opgg",
+            "id": "2077",
+            "file": "UpgradeHubris_large.png"
+          },
+          "name": {
+            "zh": "贪欲束缚",
+            "en": "贪欲束缚"
           },
           "priority": 10
         }
@@ -47489,7 +47489,7 @@
       "tierLabel": "B",
       "rank": 102,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/nocturne/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -47621,6 +47621,22 @@
           "priority": 8
         },
         {
+          "id": "3176",
+          "metaId": "3176",
+          "iconFile": "545598f858b42c9d.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/545598f858b42c9d.png",
+            "source": "opgg",
+            "id": "3176",
+            "file": "545598f858b42c9d.png"
+          },
+          "name": {
+            "zh": "强化!",
+            "en": "强化!"
+          },
+          "priority": 9
+        },
+        {
           "id": "1238",
           "metaId": "1238",
           "iconFile": "TransmutePrismatic_large.png",
@@ -47633,22 +47649,6 @@
           "name": {
             "zh": "质变：棱彩阶",
             "en": "质变：棱彩阶"
-          },
-          "priority": 9
-        },
-        {
-          "id": "3081",
-          "metaId": "3081",
-          "iconFile": "22e777fb39a79261.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/22e777fb39a79261.png",
-            "source": "opgg",
-            "id": "3081",
-            "file": "22e777fb39a79261.png"
-          },
-          "name": {
-            "zh": "命运之武器",
-            "en": "命运之武器"
           },
           "priority": 10
         }
@@ -47833,7 +47833,7 @@
       "tierLabel": "B",
       "rank": 103,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/orianna/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -47869,22 +47869,6 @@
           "priority": 2
         },
         {
-          "id": "1048",
-          "metaId": "1048",
-          "iconFile": "JeweledGauntlet_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
-            "source": "opgg",
-            "id": "1048",
-            "file": "JeweledGauntlet_large.png"
-          },
-          "name": {
-            "zh": "珠光护手",
-            "en": "珠光护手"
-          },
-          "priority": 3
-        },
-        {
           "id": "1068",
           "metaId": "1068",
           "iconFile": "Recursion_large.png",
@@ -47897,6 +47881,22 @@
           "name": {
             "zh": "循环往复",
             "en": "循环往复"
+          },
+          "priority": 3
+        },
+        {
+          "id": "1048",
+          "metaId": "1048",
+          "iconFile": "JeweledGauntlet_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
+            "source": "opgg",
+            "id": "1048",
+            "file": "JeweledGauntlet_large.png"
+          },
+          "name": {
+            "zh": "珠光护手",
+            "en": "珠光护手"
           },
           "priority": 4
         },
@@ -48318,7 +48318,7 @@
       "tierLabel": "B",
       "rank": 104,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/xayah/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -48781,7 +48781,7 @@
       "tierLabel": "B",
       "rank": 105,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/skarner/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -48865,22 +48865,6 @@
           "priority": 5
         },
         {
-          "id": "1152",
-          "metaId": "1152",
-          "iconFile": "Quest_SteelYourHeart_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Quest_SteelYourHeart_large.png",
-            "source": "opgg",
-            "id": "1152",
-            "file": "Quest_SteelYourHeart_large.png"
-          },
-          "name": {
-            "zh": "钢化你心",
-            "en": "钢化你心"
-          },
-          "priority": 6
-        },
-        {
           "id": "1013",
           "metaId": "1013",
           "iconFile": "CelestialBody_large.png",
@@ -48893,6 +48877,22 @@
           "name": {
             "zh": "星界躯体",
             "en": "星界躯体"
+          },
+          "priority": 6
+        },
+        {
+          "id": "1152",
+          "metaId": "1152",
+          "iconFile": "Quest_SteelYourHeart_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Quest_SteelYourHeart_large.png",
+            "source": "opgg",
+            "id": "1152",
+            "file": "Quest_SteelYourHeart_large.png"
+          },
+          "name": {
+            "zh": "钢化你心",
+            "en": "钢化你心"
           },
           "priority": 7
         },
@@ -49299,7 +49299,7 @@
       "tierLabel": "B",
       "rank": 106,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/sejuani/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -49817,7 +49817,7 @@
       "tierLabel": "B",
       "rank": 107,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/vi/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -49933,22 +49933,6 @@
           "priority": 7
         },
         {
-          "id": "3004",
-          "metaId": "3004",
-          "iconFile": "Overextender_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
-            "source": "opgg",
-            "id": "3004",
-            "file": "Overextender_large.png"
-          },
-          "name": {
-            "zh": "罪恶快感！",
-            "en": "罪恶快感！"
-          },
-          "priority": 8
-        },
-        {
           "id": "2078",
           "metaId": "2078",
           "iconFile": "GenericAbilityAugmentIcon_Gold.png",
@@ -49961,6 +49945,22 @@
           "name": {
             "zh": "连锁反应",
             "en": "连锁反应"
+          },
+          "priority": 8
+        },
+        {
+          "id": "3004",
+          "metaId": "3004",
+          "iconFile": "Overextender_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
+            "source": "opgg",
+            "id": "3004",
+            "file": "Overextender_large.png"
+          },
+          "name": {
+            "zh": "罪恶快感！",
+            "en": "罪恶快感！"
           },
           "priority": 9
         },
@@ -50302,7 +50302,7 @@
       "tierLabel": "B",
       "rank": 108,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/rammus/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -50809,7 +50809,7 @@
       "tierLabel": "B",
       "rank": 109,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/quinn/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -51245,7 +51245,7 @@
       "tierLabel": "B",
       "rank": 110,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/rakan/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -51741,25 +51741,9 @@
       "tierLabel": "B",
       "rank": 111,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/amumu/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
-        {
-          "id": "3049",
-          "metaId": "3049",
-          "iconFile": "a5f7fc50c1b61b38.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
-            "source": "opgg",
-            "id": "3049",
-            "file": "a5f7fc50c1b61b38.png"
-          },
-          "name": {
-            "zh": "装甲冲击",
-            "en": "装甲冲击"
-          },
-          "priority": 1
-        },
         {
           "id": "3263",
           "metaId": "3263",
@@ -51773,6 +51757,22 @@
           "name": {
             "zh": "超坚定风采",
             "en": "超坚定风采"
+          },
+          "priority": 1
+        },
+        {
+          "id": "3049",
+          "metaId": "3049",
+          "iconFile": "a5f7fc50c1b61b38.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
+            "source": "opgg",
+            "id": "3049",
+            "file": "a5f7fc50c1b61b38.png"
+          },
+          "name": {
+            "zh": "装甲冲击",
+            "en": "装甲冲击"
           },
           "priority": 2
         },
@@ -52226,7 +52226,7 @@
       "tierLabel": "B",
       "rank": 112,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/fizz/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -52700,7 +52700,7 @@
       "tierLabel": "B",
       "rank": 113,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/veigar/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -53196,7 +53196,7 @@
       "tierLabel": "B",
       "rank": 114,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ziggs/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -53659,7 +53659,7 @@
       "tierLabel": "B",
       "rank": 115,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/udyr/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -54053,7 +54053,7 @@
       "tierLabel": "B",
       "rank": 116,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/cassiopeia/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -54169,22 +54169,6 @@
           "priority": 7
         },
         {
-          "id": "1048",
-          "metaId": "1048",
-          "iconFile": "JeweledGauntlet_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
-            "source": "opgg",
-            "id": "1048",
-            "file": "JeweledGauntlet_large.png"
-          },
-          "name": {
-            "zh": "珠光护手",
-            "en": "珠光护手"
-          },
-          "priority": 8
-        },
-        {
           "id": "2136",
           "metaId": "2136",
           "iconFile": "GenericAbilityAugmentIcon_Silver.png",
@@ -54197,6 +54181,22 @@
           "name": {
             "zh": "可靠武器",
             "en": "可靠武器"
+          },
+          "priority": 8
+        },
+        {
+          "id": "1048",
+          "metaId": "1048",
+          "iconFile": "JeweledGauntlet_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
+            "source": "opgg",
+            "id": "1048",
+            "file": "JeweledGauntlet_large.png"
+          },
+          "name": {
+            "zh": "珠光护手",
+            "en": "珠光护手"
           },
           "priority": 9
         },
@@ -54549,7 +54549,7 @@
       "tierLabel": "B",
       "rank": 117,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/illaoi/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -54985,7 +54985,7 @@
       "tierLabel": "B",
       "rank": 118,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/lissandra/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -55085,22 +55085,6 @@
           "priority": 6
         },
         {
-          "id": "1318",
-          "metaId": "1318",
-          "iconFile": "UpgradeZH_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeZH_large.png",
-            "source": "opgg",
-            "id": "1318",
-            "file": "UpgradeZH_large.png"
-          },
-          "name": {
-            "zh": "升级：中娅",
-            "en": "升级：中娅"
-          },
-          "priority": 7
-        },
-        {
           "id": "1048",
           "metaId": "1048",
           "iconFile": "JeweledGauntlet_large.png",
@@ -55113,6 +55097,22 @@
           "name": {
             "zh": "珠光护手",
             "en": "珠光护手"
+          },
+          "priority": 7
+        },
+        {
+          "id": "1318",
+          "metaId": "1318",
+          "iconFile": "UpgradeZH_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeZH_large.png",
+            "source": "opgg",
+            "id": "1318",
+            "file": "UpgradeZH_large.png"
+          },
+          "name": {
+            "zh": "升级：中娅",
+            "en": "升级：中娅"
           },
           "priority": 8
         },
@@ -55448,7 +55448,7 @@
       "tierLabel": "B",
       "rank": 119,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/lulu/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -55977,7 +55977,7 @@
       "tierLabel": "B",
       "rank": 120,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/braum/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -56468,7 +56468,7 @@
       "tierLabel": "B",
       "rank": 121,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/diana/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -56942,7 +56942,7 @@
       "tierLabel": "B",
       "rank": 122,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/qiyana/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -57058,6 +57058,22 @@
           "priority": 7
         },
         {
+          "id": "1048",
+          "metaId": "1048",
+          "iconFile": "JeweledGauntlet_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
+            "source": "opgg",
+            "id": "1048",
+            "file": "JeweledGauntlet_large.png"
+          },
+          "name": {
+            "zh": "珠光护手",
+            "en": "珠光护手"
+          },
+          "priority": 8
+        },
+        {
           "id": "1238",
           "metaId": "1238",
           "iconFile": "TransmutePrismatic_large.png",
@@ -57071,7 +57087,7 @@
             "zh": "质变：棱彩阶",
             "en": "质变：棱彩阶"
           },
-          "priority": 8
+          "priority": 9
         },
         {
           "id": "1310",
@@ -57086,22 +57102,6 @@
           "name": {
             "zh": "小丑学院",
             "en": "小丑学院"
-          },
-          "priority": 9
-        },
-        {
-          "id": "3081",
-          "metaId": "3081",
-          "iconFile": "22e777fb39a79261.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/22e777fb39a79261.png",
-            "source": "opgg",
-            "id": "3081",
-            "file": "22e777fb39a79261.png"
-          },
-          "name": {
-            "zh": "命运之武器",
-            "en": "命运之武器"
           },
           "priority": 10
         }
@@ -57460,7 +57460,7 @@
       "tierLabel": "B",
       "rank": 123,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/renekton/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -57544,22 +57544,6 @@
           "priority": 5
         },
         {
-          "id": "1344",
-          "metaId": "1344",
-          "iconFile": "FinalForm_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/FinalForm_large.png",
-            "source": "opgg",
-            "id": "1344",
-            "file": "FinalForm_large.png"
-          },
-          "name": {
-            "zh": "最终形态",
-            "en": "最终形态"
-          },
-          "priority": 6
-        },
-        {
           "id": "2091",
           "metaId": "2091",
           "iconFile": "EndlessDecimate_large.png",
@@ -57572,6 +57556,22 @@
           "name": {
             "zh": "无尽大杀四方",
             "en": "无尽大杀四方"
+          },
+          "priority": 6
+        },
+        {
+          "id": "1344",
+          "metaId": "1344",
+          "iconFile": "FinalForm_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/FinalForm_large.png",
+            "source": "opgg",
+            "id": "1344",
+            "file": "FinalForm_large.png"
+          },
+          "name": {
+            "zh": "最终形态",
+            "en": "最终形态"
           },
           "priority": 7
         },
@@ -57896,7 +57896,7 @@
       "tierLabel": "B",
       "rank": 124,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kindred/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -58370,7 +58370,7 @@
       "tierLabel": "B",
       "rank": 125,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ksante/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -58866,7 +58866,7 @@
       "tierLabel": "B",
       "rank": 126,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/samira/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -59362,7 +59362,7 @@
       "tierLabel": "B",
       "rank": 127,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/lucian/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -59847,7 +59847,7 @@
       "tierLabel": "B",
       "rank": 128,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ornn/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -60354,7 +60354,7 @@
       "tierLabel": "B",
       "rank": 129,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/naafiri/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -60486,22 +60486,6 @@
           "priority": 8
         },
         {
-          "id": "1084",
-          "metaId": "1084",
-          "iconFile": "ThreadTheNeedle_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ThreadTheNeedle_large.png",
-            "source": "opgg",
-            "id": "1084",
-            "file": "ThreadTheNeedle_large.png"
-          },
-          "name": {
-            "zh": "穿针引线",
-            "en": "穿针引线"
-          },
-          "priority": 9
-        },
-        {
           "id": "1320",
           "metaId": "1320",
           "iconFile": "UpgradeCollector_large.png",
@@ -60514,6 +60498,22 @@
           "name": {
             "zh": "升级：收集者",
             "en": "升级：收集者"
+          },
+          "priority": 9
+        },
+        {
+          "id": "1084",
+          "metaId": "1084",
+          "iconFile": "ThreadTheNeedle_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ThreadTheNeedle_large.png",
+            "source": "opgg",
+            "id": "1084",
+            "file": "ThreadTheNeedle_large.png"
+          },
+          "name": {
+            "zh": "穿针引线",
+            "en": "穿针引线"
           },
           "priority": 10
         }
@@ -60850,7 +60850,7 @@
       "tierLabel": "B",
       "rank": 130,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kogmaw/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -61324,7 +61324,7 @@
       "tierLabel": "B",
       "rank": 131,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/mel/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -61831,7 +61831,7 @@
       "tierLabel": "B",
       "rank": 132,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/gragas/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -62305,7 +62305,7 @@
       "tierLabel": "B",
       "rank": 133,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/gnar/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -62341,22 +62341,6 @@
           "priority": 2
         },
         {
-          "id": "3049",
-          "metaId": "3049",
-          "iconFile": "a5f7fc50c1b61b38.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
-            "source": "opgg",
-            "id": "3049",
-            "file": "a5f7fc50c1b61b38.png"
-          },
-          "name": {
-            "zh": "装甲冲击",
-            "en": "装甲冲击"
-          },
-          "priority": 3
-        },
-        {
           "id": "3131",
           "metaId": "3131",
           "iconFile": "dd999552367027e8.png",
@@ -62369,6 +62353,22 @@
           "name": {
             "zh": "屹立不倒",
             "en": "屹立不倒"
+          },
+          "priority": 3
+        },
+        {
+          "id": "3049",
+          "metaId": "3049",
+          "iconFile": "a5f7fc50c1b61b38.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
+            "source": "opgg",
+            "id": "3049",
+            "file": "a5f7fc50c1b61b38.png"
+          },
+          "name": {
+            "zh": "装甲冲击",
+            "en": "装甲冲击"
           },
           "priority": 4
         },
@@ -62779,7 +62779,7 @@
       "tierLabel": "B",
       "rank": 134,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/katarina/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -63253,7 +63253,7 @@
       "tierLabel": "B",
       "rank": 135,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/urgot/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -63575,7 +63575,7 @@
       "tierLabel": "B",
       "rank": 136,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/zac/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -64060,7 +64060,7 @@
       "tierLabel": "B",
       "rank": 137,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kennen/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -64192,22 +64192,6 @@
           "priority": 8
         },
         {
-          "id": "1318",
-          "metaId": "1318",
-          "iconFile": "UpgradeZH_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeZH_large.png",
-            "source": "opgg",
-            "id": "1318",
-            "file": "UpgradeZH_large.png"
-          },
-          "name": {
-            "zh": "升级：中娅",
-            "en": "升级：中娅"
-          },
-          "priority": 9
-        },
-        {
           "id": "1112",
           "metaId": "1112",
           "iconFile": "UltimateUnstoppable_large.png",
@@ -64220,6 +64204,22 @@
           "name": {
             "zh": "终极不可阻挡",
             "en": "终极不可阻挡"
+          },
+          "priority": 9
+        },
+        {
+          "id": "1318",
+          "metaId": "1318",
+          "iconFile": "UpgradeZH_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/UpgradeZH_large.png",
+            "source": "opgg",
+            "id": "1318",
+            "file": "UpgradeZH_large.png"
+          },
+          "name": {
+            "zh": "升级：中娅",
+            "en": "升级：中娅"
           },
           "priority": 10
         }
@@ -64545,7 +64545,7 @@
       "tierLabel": "B",
       "rank": 138,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/vladimir/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -65008,7 +65008,7 @@
       "tierLabel": "B",
       "rank": 139,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/akshan/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -65504,7 +65504,7 @@
       "tierLabel": "B",
       "rank": 140,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/hecarim/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -66044,7 +66044,7 @@
       "tierLabel": "B",
       "rank": 141,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/brand/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -66128,22 +66128,6 @@
           "priority": 5
         },
         {
-          "id": "1030",
-          "metaId": "1030",
-          "iconFile": "Eureka_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Eureka_large.png",
-            "source": "opgg",
-            "id": "1030",
-            "file": "Eureka_large.png"
-          },
-          "name": {
-            "zh": "尤里卡",
-            "en": "尤里卡"
-          },
-          "priority": 6
-        },
-        {
           "id": "1415",
           "metaId": "1415",
           "iconFile": "TwinFire_large.png",
@@ -66157,7 +66141,7 @@
             "zh": "双生火焰",
             "en": "双生火焰"
           },
-          "priority": 7
+          "priority": 6
         },
         {
           "id": "1390",
@@ -66172,6 +66156,22 @@
           "name": {
             "zh": "超凡邪恶",
             "en": "超凡邪恶"
+          },
+          "priority": 7
+        },
+        {
+          "id": "1030",
+          "metaId": "1030",
+          "iconFile": "Eureka_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Eureka_large.png",
+            "source": "opgg",
+            "id": "1030",
+            "file": "Eureka_large.png"
+          },
+          "name": {
+            "zh": "尤里卡",
+            "en": "尤里卡"
           },
           "priority": 8
         },
@@ -66529,7 +66529,7 @@
       "tierLabel": "B",
       "rank": 142,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/aatrox/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -66597,22 +66597,6 @@
           "priority": 4
         },
         {
-          "id": "3129",
-          "metaId": "3129",
-          "iconFile": "95f30f90506d6bda.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/95f30f90506d6bda.png",
-            "source": "opgg",
-            "id": "3129",
-            "file": "95f30f90506d6bda.png"
-          },
-          "name": {
-            "zh": "吸元秘术",
-            "en": "吸元秘术"
-          },
-          "priority": 5
-        },
-        {
           "id": "3060",
           "metaId": "3060",
           "iconFile": "GenericAbilityAugmentIcon_Gold.png",
@@ -66625,6 +66609,22 @@
           "name": {
             "zh": "单曲红人",
             "en": "单曲红人"
+          },
+          "priority": 5
+        },
+        {
+          "id": "3129",
+          "metaId": "3129",
+          "iconFile": "95f30f90506d6bda.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/95f30f90506d6bda.png",
+            "source": "opgg",
+            "id": "3129",
+            "file": "95f30f90506d6bda.png"
+          },
+          "name": {
+            "zh": "吸元秘术",
+            "en": "吸元秘术"
           },
           "priority": 6
         },
@@ -66987,7 +66987,7 @@
       "tierLabel": "B",
       "rank": 143,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/khazix/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -67007,22 +67007,6 @@
           "priority": 1
         },
         {
-          "id": "1048",
-          "metaId": "1048",
-          "iconFile": "JeweledGauntlet_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
-            "source": "opgg",
-            "id": "1048",
-            "file": "JeweledGauntlet_large.png"
-          },
-          "name": {
-            "zh": "珠光护手",
-            "en": "珠光护手"
-          },
-          "priority": 2
-        },
-        {
           "id": "1007",
           "metaId": "1007",
           "iconFile": "BluntForce_large.png",
@@ -67035,6 +67019,22 @@
           "name": {
             "zh": "大力",
             "en": "大力"
+          },
+          "priority": 2
+        },
+        {
+          "id": "1048",
+          "metaId": "1048",
+          "iconFile": "JeweledGauntlet_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
+            "source": "opgg",
+            "id": "1048",
+            "file": "JeweledGauntlet_large.png"
+          },
+          "name": {
+            "zh": "珠光护手",
+            "en": "珠光护手"
           },
           "priority": 3
         },
@@ -67472,7 +67472,7 @@
       "tierLabel": "B",
       "rank": 144,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/fiddlesticks/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -67540,22 +67540,6 @@
           "priority": 4
         },
         {
-          "id": "3055",
-          "metaId": "3055",
-          "iconFile": "Zealot_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Zealot_large.png",
-            "source": "opgg",
-            "id": "3055",
-            "file": "Zealot_large.png"
-          },
-          "name": {
-            "zh": "终极循环往复",
-            "en": "终极循环往复"
-          },
-          "priority": 5
-        },
-        {
           "id": "3118",
           "metaId": "3118",
           "iconFile": "33e5afaf13a9be8e.png",
@@ -67568,6 +67552,22 @@
           "name": {
             "zh": "奥术公理",
             "en": "奥术公理"
+          },
+          "priority": 5
+        },
+        {
+          "id": "3055",
+          "metaId": "3055",
+          "iconFile": "Zealot_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Zealot_large.png",
+            "source": "opgg",
+            "id": "3055",
+            "file": "Zealot_large.png"
+          },
+          "name": {
+            "zh": "终极循环往复",
+            "en": "终极循环往复"
           },
           "priority": 6
         },
@@ -67946,7 +67946,7 @@
       "tierLabel": "B",
       "rank": 145,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/varus/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -68442,7 +68442,7 @@
       "tierLabel": "B",
       "rank": 146,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/twitch/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -68927,7 +68927,7 @@
       "tierLabel": "B",
       "rank": 147,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/mordekaiser/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -69390,7 +69390,7 @@
       "tierLabel": "B",
       "rank": 148,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/karma/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -69908,7 +69908,7 @@
       "tierLabel": "B",
       "rank": 149,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/zoe/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -70382,7 +70382,7 @@
       "tierLabel": "B",
       "rank": 150,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/locke/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -70878,7 +70878,7 @@
       "tierLabel": "B",
       "rank": 151,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/nunu/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -70994,22 +70994,6 @@
           "priority": 7
         },
         {
-          "id": "3004",
-          "metaId": "3004",
-          "iconFile": "Overextender_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
-            "source": "opgg",
-            "id": "3004",
-            "file": "Overextender_large.png"
-          },
-          "name": {
-            "zh": "罪恶快感！",
-            "en": "罪恶快感！"
-          },
-          "priority": 8
-        },
-        {
           "id": "1238",
           "metaId": "1238",
           "iconFile": "TransmutePrismatic_large.png",
@@ -71022,6 +71006,22 @@
           "name": {
             "zh": "质变：棱彩阶",
             "en": "质变：棱彩阶"
+          },
+          "priority": 8
+        },
+        {
+          "id": "3004",
+          "metaId": "3004",
+          "iconFile": "Overextender_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
+            "source": "opgg",
+            "id": "3004",
+            "file": "Overextender_large.png"
+          },
+          "name": {
+            "zh": "罪恶快感！",
+            "en": "罪恶快感！"
           },
           "priority": 9
         },
@@ -71265,7 +71265,7 @@
       "tierLabel": "B",
       "rank": 152,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/senna/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -71381,22 +71381,6 @@
           "priority": 7
         },
         {
-          "id": "1328",
-          "metaId": "1328",
-          "iconFile": "CriticalRhythm_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CriticalRhythm_large.png",
-            "source": "opgg",
-            "id": "1328",
-            "file": "CriticalRhythm_large.png"
-          },
-          "name": {
-            "zh": "暴击律动",
-            "en": "暴击律动"
-          },
-          "priority": 8
-        },
-        {
           "id": "2133",
           "metaId": "2133",
           "iconFile": "GenericAbilityAugmentIcon_Gold.png",
@@ -71409,6 +71393,22 @@
           "name": {
             "zh": "仁慈打击",
             "en": "仁慈打击"
+          },
+          "priority": 8
+        },
+        {
+          "id": "1328",
+          "metaId": "1328",
+          "iconFile": "CriticalRhythm_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/CriticalRhythm_large.png",
+            "source": "opgg",
+            "id": "1328",
+            "file": "CriticalRhythm_large.png"
+          },
+          "name": {
+            "zh": "暴击律动",
+            "en": "暴击律动"
           },
           "priority": 9
         },
@@ -71772,7 +71772,7 @@
       "tierLabel": "B",
       "rank": 153,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/akali/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -72257,7 +72257,7 @@
       "tierLabel": "B",
       "rank": 154,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/jhin/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -72753,7 +72753,7 @@
       "tierLabel": "B",
       "rank": 155,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/tristana/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -73216,7 +73216,7 @@
       "tierLabel": "B",
       "rank": 156,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/pyke/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -73723,7 +73723,7 @@
       "tierLabel": "B",
       "rank": 157,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/neeko/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -74197,7 +74197,7 @@
       "tierLabel": "B",
       "rank": 158,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/lux/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -74660,7 +74660,7 @@
       "tierLabel": "B",
       "rank": 159,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/garen/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -74808,18 +74808,18 @@
           "priority": 9
         },
         {
-          "id": "1006",
-          "metaId": "1006",
-          "iconFile": "BladeWaltz_large.png",
+          "id": "2076",
+          "metaId": "2076",
+          "iconFile": "GenericAbilityAugmentIcon_Silver.png",
           "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/BladeWaltz_large.png",
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Silver.png",
             "source": "opgg",
-            "id": "1006",
-            "file": "BladeWaltz_large.png"
+            "id": "2076",
+            "file": "GenericAbilityAugmentIcon_Silver.png"
           },
           "name": {
-            "zh": "利刃华尔兹",
-            "en": "利刃华尔兹"
+            "zh": "保持坚定",
+            "en": "保持坚定"
           },
           "priority": 10
         }
@@ -75107,7 +75107,7 @@
       "tierLabel": "B",
       "rank": 160,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/jayce/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -75636,7 +75636,7 @@
       "tierLabel": "B",
       "rank": 161,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/leblanc/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -75704,22 +75704,6 @@
           "priority": 4
         },
         {
-          "id": "2054",
-          "metaId": "2054",
-          "iconFile": "GenericAbilityAugmentIcon_Prismatic.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Prismatic.png",
-            "source": "opgg",
-            "id": "2054",
-            "file": "GenericAbilityAugmentIcon_Prismatic.png"
-          },
-          "name": {
-            "zh": "三重射击",
-            "en": "三重射击"
-          },
-          "priority": 5
-        },
-        {
           "id": "1097",
           "metaId": "1097",
           "iconFile": "WitchfulThinking_large.png",
@@ -75732,6 +75716,22 @@
           "name": {
             "zh": "巫师式思考",
             "en": "巫师式思考"
+          },
+          "priority": 5
+        },
+        {
+          "id": "2054",
+          "metaId": "2054",
+          "iconFile": "GenericAbilityAugmentIcon_Prismatic.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/GenericAbilityAugmentIcon_Prismatic.png",
+            "source": "opgg",
+            "id": "2054",
+            "file": "GenericAbilityAugmentIcon_Prismatic.png"
+          },
+          "name": {
+            "zh": "三重射击",
+            "en": "三重射击"
           },
           "priority": 6
         },
@@ -76121,7 +76121,7 @@
       "tierLabel": "B",
       "rank": 162,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/anivia/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -76650,7 +76650,7 @@
       "tierLabel": "B",
       "rank": 163,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/nidalee/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -77113,7 +77113,7 @@
       "tierLabel": "B",
       "rank": 164,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/jarvaniv/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -77181,22 +77181,6 @@
           "priority": 4
         },
         {
-          "id": "3004",
-          "metaId": "3004",
-          "iconFile": "Overextender_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
-            "source": "opgg",
-            "id": "3004",
-            "file": "Overextender_large.png"
-          },
-          "name": {
-            "zh": "罪恶快感！",
-            "en": "罪恶快感！"
-          },
-          "priority": 5
-        },
-        {
           "id": "3176",
           "metaId": "3176",
           "iconFile": "545598f858b42c9d.png",
@@ -77209,6 +77193,22 @@
           "name": {
             "zh": "强化!",
             "en": "强化!"
+          },
+          "priority": 5
+        },
+        {
+          "id": "3004",
+          "metaId": "3004",
+          "iconFile": "Overextender_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Overextender_large.png",
+            "source": "opgg",
+            "id": "3004",
+            "file": "Overextender_large.png"
+          },
+          "name": {
+            "zh": "罪恶快感！",
+            "en": "罪恶快感！"
           },
           "priority": 6
         },
@@ -77598,7 +77598,7 @@
       "tierLabel": "B",
       "rank": 165,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/malphite/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -77698,6 +77698,22 @@
           "priority": 6
         },
         {
+          "id": "1353",
+          "metaId": "1353",
+          "iconFile": "Tank_Engine_Large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/Tank_Engine_Large.png",
+            "source": "opgg",
+            "id": "1353",
+            "file": "Tank_Engine_Large.png"
+          },
+          "name": {
+            "zh": "坦克引擎",
+            "en": "坦克引擎"
+          },
+          "priority": 7
+        },
+        {
           "id": "1211",
           "metaId": "1211",
           "iconFile": "ItsKillingTime_large.png",
@@ -77711,7 +77727,7 @@
             "zh": "杀戮时间到了",
             "en": "杀戮时间到了"
           },
-          "priority": 7
+          "priority": 8
         },
         {
           "id": "3176",
@@ -77727,7 +77743,7 @@
             "zh": "强化!",
             "en": "强化!"
           },
-          "priority": 8
+          "priority": 9
         },
         {
           "id": "1030",
@@ -77742,22 +77758,6 @@
           "name": {
             "zh": "尤里卡",
             "en": "尤里卡"
-          },
-          "priority": 9
-        },
-        {
-          "id": "1048",
-          "metaId": "1048",
-          "iconFile": "JeweledGauntlet_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/JeweledGauntlet_large.png",
-            "source": "opgg",
-            "id": "1048",
-            "file": "JeweledGauntlet_large.png"
-          },
-          "name": {
-            "zh": "珠光护手",
-            "en": "珠光护手"
           },
           "priority": 10
         }
@@ -78061,7 +78061,7 @@
       "tierLabel": "B",
       "rank": 166,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/chogath/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -78161,22 +78161,6 @@
           "priority": 6
         },
         {
-          "id": "3049",
-          "metaId": "3049",
-          "iconFile": "a5f7fc50c1b61b38.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
-            "source": "opgg",
-            "id": "3049",
-            "file": "a5f7fc50c1b61b38.png"
-          },
-          "name": {
-            "zh": "装甲冲击",
-            "en": "装甲冲击"
-          },
-          "priority": 7
-        },
-        {
           "id": "1152",
           "metaId": "1152",
           "iconFile": "Quest_SteelYourHeart_large.png",
@@ -78189,6 +78173,22 @@
           "name": {
             "zh": "钢化你心",
             "en": "钢化你心"
+          },
+          "priority": 7
+        },
+        {
+          "id": "3049",
+          "metaId": "3049",
+          "iconFile": "a5f7fc50c1b61b38.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
+            "source": "opgg",
+            "id": "3049",
+            "file": "a5f7fc50c1b61b38.png"
+          },
+          "name": {
+            "zh": "装甲冲击",
+            "en": "装甲冲击"
           },
           "priority": 8
         },
@@ -78557,7 +78557,7 @@
       "tierLabel": "C",
       "rank": 167,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/shaco/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -79031,7 +79031,7 @@
       "tierLabel": "C",
       "rank": 168,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/karthus/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -79051,22 +79051,6 @@
           "priority": 1
         },
         {
-          "id": "1211",
-          "metaId": "1211",
-          "iconFile": "ItsKillingTime_large.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ItsKillingTime_large.png",
-            "source": "opgg",
-            "id": "1211",
-            "file": "ItsKillingTime_large.png"
-          },
-          "name": {
-            "zh": "杀戮时间到了",
-            "en": "杀戮时间到了"
-          },
-          "priority": 2
-        },
-        {
           "id": "1030",
           "metaId": "1030",
           "iconFile": "Eureka_large.png",
@@ -79079,6 +79063,22 @@
           "name": {
             "zh": "尤里卡",
             "en": "尤里卡"
+          },
+          "priority": 2
+        },
+        {
+          "id": "1211",
+          "metaId": "1211",
+          "iconFile": "ItsKillingTime_large.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/ItsKillingTime_large.png",
+            "source": "opgg",
+            "id": "1211",
+            "file": "ItsKillingTime_large.png"
+          },
+          "name": {
+            "zh": "杀戮时间到了",
+            "en": "杀戮时间到了"
           },
           "priority": 3
         },
@@ -79505,7 +79505,7 @@
       "tierLabel": "C",
       "rank": 169,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/leesin/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -79979,7 +79979,7 @@
       "tierLabel": "C",
       "rank": 170,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ezreal/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -80508,7 +80508,7 @@
       "tierLabel": "C",
       "rank": 171,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/blitzcrank/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -80544,22 +80544,6 @@
           "priority": 2
         },
         {
-          "id": "3049",
-          "metaId": "3049",
-          "iconFile": "a5f7fc50c1b61b38.png",
-          "icon": {
-            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
-            "source": "opgg",
-            "id": "3049",
-            "file": "a5f7fc50c1b61b38.png"
-          },
-          "name": {
-            "zh": "装甲冲击",
-            "en": "装甲冲击"
-          },
-          "priority": 3
-        },
-        {
           "id": "1353",
           "metaId": "1353",
           "iconFile": "Tank_Engine_Large.png",
@@ -80572,6 +80556,22 @@
           "name": {
             "zh": "坦克引擎",
             "en": "坦克引擎"
+          },
+          "priority": 3
+        },
+        {
+          "id": "3049",
+          "metaId": "3049",
+          "iconFile": "a5f7fc50c1b61b38.png",
+          "icon": {
+            "url": "https://opgg-static.akamaized.net/meta/images/lol/latest/aram-augment/a5f7fc50c1b61b38.png",
+            "source": "opgg",
+            "id": "3049",
+            "file": "a5f7fc50c1b61b38.png"
+          },
+          "name": {
+            "zh": "装甲冲击",
+            "en": "装甲冲击"
           },
           "priority": 4
         },
@@ -80993,7 +80993,7 @@
       "tierLabel": "C",
       "rank": 172,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/kaisa/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
@@ -81414,7 +81414,7 @@
       "tierLabel": "D",
       "rank": 173,
       "sourceUrl": "https://op.gg/zh-cn/lol/modes/aram-mayhem/ashe/build",
-      "syncedAt": "2026-12-12T18:49:06.650Z",
+      "syncedAt": "2026-12-12T22:35:53.312Z",
       "detailStatus": "synced",
       "augments": [
         {
